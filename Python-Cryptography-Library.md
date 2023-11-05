@@ -8,7 +8,8 @@ When organizations want to pass information between platforms without third-part
 Ed25519 encryption is another encryption algorithm similar to RSA encryption. The Shuttle Tracker server utilizes this type of encryption, hence the focus on it. The functions that are generally important are the Ed25519PrivateKey.generate() function, the .public_key() function the .sign() function, and the .verify(_key_, _authentication message in bytes_) function.
 
 In order to use these functions, the following line must be added to the top of the .py file:
-`\nfrom cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey`
+
+`from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey`
 
 The Ed25519PrivateKey.generate(), as can be guessed, randomly generates a secure private key using Ed25519 encryption. This is not a requirement for a user, but can certainly be helpful for new users of a developer's platform.
 
