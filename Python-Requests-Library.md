@@ -6,9 +6,15 @@ There are several important aspects of the Requests library, from basic function
 
 The .get function allows a user to pull data from the server for further utilization.
 
-The .post function sends the data in whatever format the server accepts (usually it is a JSON file type).
+`r = requests.get('https://api.github.com/events')`
+
+The .post function sends the data in whatever format the server accepts.
+
+`r = requests.post('https://httpbin.org/post', data=payload)`
 
 The .status function allows the user to check for error codes such as 404, 403, and 200 to make sure that the data sent to server was accepted.
+
+`if (r.status_code == 403) { print("Error Code...") }`
 
 ## Installation
 Since this is a Python library, it is required to have the 'pip' package manager, which allows developers to install various programs. The specific pip command is as follows: `pip install requests`
